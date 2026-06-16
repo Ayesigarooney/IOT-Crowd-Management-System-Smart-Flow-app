@@ -1,0 +1,58 @@
+name: smartflow
+description: SmartFlow - Advanced Intelligent Crowd Monitoring System
+publish_to: 'none'
+version: 2.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  web_socket_channel: ^3.0.0
+  fl_chart: ^0.70.0
+  flutter_animate: ^4.5.0
+  shared_preferences: ^2.4.25
+  lottie: ^3.1.2
+  network_info_plus: ^8.1.0
+  intl: ^0.19.0
+  pdf: ^3.10.8
+  path_provider: ^2.1.4
+  haptic_feedback: ^0.6.4+3
+  csv: ^6.0.0              # For CSV export
+  wifi_iot: ^0.3.19+2
+  flutter_blue_plus: ^1.32.0 # Bluetooth scanning & connection
+  permission_handler: ^11.3.1
+  flutter_local_notifications: ^17.2.2
+  share_plus: ^13.1.0
+  sqflite: ^2.3.0          # Local database for historical data
+  google_fonts: ^6.1.0     # Professional typography
+  shimmer: ^3.0.0          # Loading animations
+  flutter_staggered_grid_view: ^0.7.0  # Advanced layouts
+  dio: ^5.4.0              # Advanced HTTP client
+  hive: ^2.2.3             # Fast local storage
+  hive_flutter: ^1.1.0     # Hive Flutter integration
+  connectivity_plus: ^6.0.0  # Network connectivity
+  package_info_plus: ^10.1.0  # App info
+  http: ^1.1.0             # HTTP requests
+  open_file: ^3.3.2        # Open saved files from device storage
+  flutter_tts: ^4.0.2      # Text-to-speech voice notifications
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.6
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/smartflow.png"
+  adaptive_icon_background: "#0A0E1A"
+  adaptive_icon_foreground: "assets/smartflow.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
