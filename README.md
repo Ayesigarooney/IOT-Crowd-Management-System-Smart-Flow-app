@@ -334,7 +334,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-Developed for computer science students to learn modern Flutter development, IoT integration, and data analytics.
+Developed by Ayesiga Rooney.
 
 ## 🤝 Contributing
 
@@ -342,7 +342,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📞 Support
 
-For issues and questions, please open an issue on GitHub.
+For issues and questions, please open an issue on GitHub or contact us on +256766088271.
 
 ---
 
