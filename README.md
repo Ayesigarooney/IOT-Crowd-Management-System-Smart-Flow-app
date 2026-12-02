@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![SmartFlow Logo](assets/smartflow.png)
+![SmartFlow Logo](assets/crowdflow.png)
 
 **Version 2.0.0** | Advanced Monitoring | Predictive Analytics | Professional Design
 
